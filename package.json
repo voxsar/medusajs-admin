@@ -46,7 +46,7 @@
     "medusa-plugin-category-images": "^1.0.17",
     "medusa-plugin-variant-images": "^1.0.5",
     "prism-react-renderer": "^2.0.4",
-    "typeorm": "^0.3.16"
+    "typeorm": "^1.1.4"
   },
   "devDependencies": {
     "@babel/cli": "^7.14.3",
